@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Sudiş Melihkuş Aşkı - Yılan Oyunu</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #2c3e50; /* Koyu Gri Mavi */
+            color: #ecf0f1; /* Açık Gri Beyaz */
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow: hidden; /* Sayfa kaydırmasını engeller */
+        }
+        h1 {
+            font-size: 3.5em; /* Başlığı daha büyük yapar */
+            color: #e74c3c; /* Aşk rengi, kırmızı */
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.4); /* Gölge efekti */
+            margin-bottom: 25px; /* Başlık ile skor arasına boşluk */
+        }
+        .skor-alani {
+            font-size: 1.8em; /* Skor yazısını büyüt */
+            color: #f1c40f; /* Altın sarısı skor */
+            margin-bottom: 20px; /* Skor ile oyun alanı arasına boşluk */
+        }
+        canvas {
+            border: 8px solid #3498db; /* Mavi çerçeve */
+            border-radius: 10px; /* Köşeleri yuvarla */
+            box-shadow: 0 0 30px rgba(0,0,0,0.6), 0 0 15px rgba(52,152,219,0.7); /* Derin gölge ve parlaklık */
+            background-color: #0d1a26; /* Koyu lacivert oyun alanı */
+        }
+        p {
+            margin-top: 20px;
+            font-size: 1.1em;
+            color: #bdc3c7; /* Açıklama rengi */
+        }
+    </style>
+</head>
+<body>
+    <h1>Sudiş & Melihkuş Aşkı</h1>
+    <div class="skor-alani">Skor: <span id="skor">0</span></div>
+    <canvas id="yilanOyunu" width="600" height="600"></canvas> <p>Ok tuşları ile yön verin!</p>
+
+    <script src="script.js"></script>
+</body>
+</html>
